@@ -1,0 +1,2 @@
+# jsProjectFirstTime
+code for js
